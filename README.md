@@ -798,3 +798,5 @@ Machine Learning | Biomedical Engineering | AI | Embedded Systems | Robotics
 ---
 
 *This project is an engineering and research initiative. All hardware configurations, algorithms, and performance claims are subject to implementation and experimental validation.*
+#   L o w e r - L i m b - E x o s k e l e t o n  
+ 
